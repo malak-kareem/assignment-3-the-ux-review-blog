@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The UX Review</title>
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- styles -->
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/media-queries.css" />
+  </head>
+  <body>
+    <!-- nav -->
+    <div class="nav-bar d-flex">
+      <div class="logo">
+        <a href="./index.html">
+          The UX <span>Review</span>
+        </a>
+      </div>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+
+      <ul class="menu d-flex">
+        <li><a href="#home">Home</a></li>
+        <li class="menu-star">
+          <img src="./icons/star-solid-full.png" alt="star" />
+        </li>
+        <li><a href="#articles">Latest Articles</a></li>
+        <li class="menu-star">
+          <img src="./icons/star-solid-full.png" alt="star" />
+        </li>
+        <li><a href="#authors">Authors</a></li>
+        <li class="menu-star">
+          <img src="./icons/star-solid-full.png" alt="star" />
+        </li>
+        <li><a href="#community">Community</a></li>
+        <li class="mobile-subscribe">
+          <a href="#newsletter" class="main-btn">Subscribe Now</a>
+        </li>
+      </ul>
+
+      <div class="nav-actions d-flex">
+        <div class="nav-btn">
+          <a href="#newsletter" class="main-btn">Subscribe Now</a>
+        </div>
+
+        <label for="menu-toggle" class="menu-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </div>
+    </div>
+
+    <!-- header -->
+    <div class="header" id="home">
+      <div class="deco-box deco-one"></div>
+      <div class="deco-box deco-two"></div>
+      <div class="deco-box deco-three"></div>
+
+      <div class="container">
+        <div class="header-row d-flex">
+          <div class="item w-100 w-lg-50">
+            <div class="header-content">
+              <div class="trend-tag">
+                <img src="./icons/star-solid-full-white.png" alt="trending" />
+                <span>Trending Now</span>
+              </div>
+
+              <h1>
+                <span class="line-dark">Brutal.</span>
+                <span class="line-coral">Thoughts.</span>
+                <span class="line-teal">Bold Ideas</span>
+              </h1>
+
+              <div class="header-desc">
+                <p>
+                  Raw, unfiltered perspectives on UI design, front-end craft,
+                  and digital culture. No buzzwords, just honest breakdowns that
+                  actually help you build better products.
+                </p>
+              </div>
+
+              <div class="header-btns d-flex">
+                <a href="#articles" class="main-btn btn-dark d-flex">
+                  <img src="./icons/rocket-solid-full.png" alt="rocket" />
+                  <span>Start Reading</span>
+                </a>
+                <a href="#community" class="main-btn btn-light d-flex">
+                  <img src="./icons/play-solid-full.png" alt="play" />
+                  <span>Watch Intro</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="item w-100 w-lg-50">
+            <div class="header-img">
+              <div class="featured-tag">Featured</div>
+              <img
+                src="./images/hero-img.png"
+                alt="hero design"
+                class="w-100 d-block"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- articles -->
+    <div class="articles" id="articles">
+      <div class="container">
+        <div class="articles-layout d-flex">
+          <div class="item w-100 w-lg-66">
+            <div class="section-head d-flex">
+              <h2>Latest Articles</h2>
+              <span class="head-badge badge-dark d-flex">
+                <img src="./icons/pen-solid-full.png" alt="fresh" />
+                Fresh Content
+              </span>
+            </div>
+
+            <div class="card">
+              <div class="d-flex card-flex">
+                <div class="card-img w-100 w-md-33">
+                  <span class="img-tag tag-yellow">Tech</span>
+                  <span class="img-tag tag-right tag-coral">New</span>
+                  <img
+                    src="./images/user-engagement-2.jpg"
+                    alt="user engagement"
+                    class="w-100 d-block"
+                  />
+                </div>
+                <div class="card-body w-100 w-md-66">
+                  <h3>Why Your Website Needs More Breathing Room</h3>
+                  <p>
+                    Clean layouts keep readers scrolling instead of bouncing.
+                    Here is how spacing, contrast, and clear hierarchy lift real
+                    user engagement without heavy tricks.
+                  </p>
+                  <div class="card-meta d-flex">
+                    <span class="meta-item d-flex">
+                      <img src="./icons/user-solid-full.png" alt="author" />
+                      Alex Rivera
+                    </span>
+                    <span class="meta-item d-flex">
+                      <img src="./icons/calendar-solid-full.png" alt="date" />
+                      Dec 18, 2026
+                    </span>
+                    <span class="meta-item d-flex">
+                      <img src="./icons/clock-solid-full.png" alt="time" />
+                      5 min read
+                    </span>
+                    <span class="meta-item meta-like d-flex">
+                      <img src="./icons/heart-solid-full-red.png" alt="likes" />
+                      142
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="d-flex card-flex">
+                <div class="card-img w-100 w-md-33">
+                  <span class="img-tag tag-teal">Design</span>
+                  <span class="img-tag tag-right tag-blue">Hot</span>
+                  <img
+                    src="./images/guide-to-typography.avif"
+                    alt="guide to typography"
+                    class="w-100 d-block"
+                  />
+                </div>
+                <div class="card-body w-100 w-md-66">
+                  <h3>A Practical Guide to Web Typography</h3>
+                  <p>
+                    Choosing fonts is only half the story. Learn how scale, line
+                    height, and font weight turn plain text into a sharp visual
+                    system that reads well on every screen.
+                  </p>
+                  <div class="card-meta d-flex">
+                    <span class="meta-item d-flex">
+                      <img src="./icons/user-solid-full.png" alt="author" />
+                      Maya Lin
+                    </span>
+                    <span class="meta-item d-flex">
+                      <img src="./icons/calendar-solid-full.png" alt="date" />
+                      Dec 14, 2026
+                    </span>
+                    <span class="meta-item d-flex">
+                      <img src="./icons/clock-solid-full.png" alt="time" />
+                      7 min read
+                    </span>
+                    <span class="meta-item meta-like d-flex">
+                      <img src="./icons/heart-solid-full-red.png" alt="likes" />
+                      218
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="d-flex card-flex">
+                <div class="card-img w-100 w-md-33">
+                  <span class="img-tag tag-pink">Culture</span>
+                  <span class="img-tag tag-right tag-violet">Viral</span>
+                  <img
+                    src="./images/anti-instagram.jpg"
+                    alt="anti instagram"
+                    class="w-100 d-block"
+                  />
+                </div>
+                <div class="card-body w-100 w-md-66">
+                  <h3>The Anti-Instagram Aesthetic Is Taking Over</h3>
+                  <p>
+                    People are tired of overly polished templates that look the
+                    same. Bold borders, raw color blocks, and honest layouts are
+                    bringing personality back to the web.
+                  </p>
+                  <div class="card-meta d-flex">
+                    <span class="meta-item d-flex">
+                      <img src="./icons/user-solid-full.png" alt="author" />
+                      Jordan Miles
+                    </span>
+                    <span class="meta-item d-flex">
+                      <img src="./icons/calendar-solid-full.png" alt="date" />
+                      Dec 10, 2026
+                    </span>
+                    <span class="meta-item d-flex">
+                      <img src="./icons/clock-solid-full.png" alt="time" />
+                      6 min read
+                    </span>
+                    <span class="meta-item meta-like d-flex">
+                      <img src="./icons/heart-solid-full-red.png" alt="likes" />
+                      309
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="load-more text-center">
+              <a href="#articles" class="main-btn btn-dark">+ Load More Articles</a>
+            </div>
+          </div>
+
+          <div class="item w-100 w-lg-33">
+            <div class="sidebar-sticky">
+              <div class="side-box">
+                <h3>Trending Now</h3>
+
+                <div class="trend-item d-flex">
+                  <span class="trend-num num-coral">01</span>
+                  <div class="trend-info">
+                    <h4>Hard Shadows vs Soft Blur</h4>
+                    <p>by Alex Rivera - 14.2k views</p>
+                  </div>
+                </div>
+
+                <div class="trend-item d-flex">
+                  <span class="trend-num num-blue">02</span>
+                  <div class="trend-info">
+                    <h4>Fixing Broken Mobile Navbars</h4>
+                    <p>by Maya Lin - 11.8k views</p>
+                  </div>
+                </div>
+
+                <div class="trend-item d-flex">
+                  <span class="trend-num num-violet">03</span>
+                  <div class="trend-info">
+                    <h4>Why Brutalist UI Works</h4>
+                    <p>by Jordan Miles - 9.4k views</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="side-box">
+                <h3>Categories</h3>
+                <ul class="cat-list">
+                  <li><a href="#articles" class="cat-yellow">Tech (24)</a></li>
+                  <li><a href="#articles" class="cat-teal">Design (18)</a></li>
+                  <li><a href="#articles" class="cat-pink">Culture (15)</a></li>
+                  <li><a href="#articles" class="cat-blue">Opinion (12)</a></li>
+                  <li><a href="#articles" class="cat-violet">Tutorials (9)</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- authors -->
+    <div class="authors" id="authors">
+      <div class="container">
+        <div class="section-center text-center">
+          <h2>Meet The Authors</h2>
+          <p>The people behind the bold opinions and honest UI critiques</p>
+          <div class="title-line"></div>
+        </div>
+
+        <div class="authors-list d-flex">
+          <div class="item w-100 w-md-50 w-lg-33">
+            <div class="inner author-card bg-cream text-center">
+              <span class="author-badge tag-coral">Founder</span>
+              <div class="author-img">
+                <img
+                  src="./images/avatar-1.jpg"
+                  alt="Alex Rivera"
+                  class="w-100 d-block"
+                />
+              </div>
+              <h3>Alex Rivera</h3>
+              <p class="author-role">UX Strategist Lead Editor</p>
+              <p class="author-bio">
+                Breaks down confusing product flows and helps teams cut noisy
+                patterns so users actually enjoy what they open.
+              </p>
+              <ul class="social-list d-flex">
+                <li>
+                  <a href="#" class="social-btn">
+                    <img src="./icons/twitter-brands-solid-full.png" alt="twitter" />
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-btn">
+                    <img src="./icons/linkedin-brands-solid-full.png" alt="linkedin" />
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-btn">
+                    <img src="./icons/instagram-brands-solid-full.png" alt="instagram" />
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="item w-100 w-md-50 w-lg-33">
+            <div class="inner author-card bg-mint text-center">
+              <span class="author-badge tag-blue">Lead</span>
+              <div class="author-img">
+                <img
+                  src="./images/avatar-2.jpg"
+                  alt="Maya Lin"
+                  class="w-100 d-block"
+                />
+              </div>
+              <h3>Maya Lin</h3>
+              <p class="author-role">Design Systems Type</p>
+              <p class="author-bio">
+                Obsessed with readable font pairings, responsive spacing, and
+                CSS techniques that stay simple under real deadlines.
+              </p>
+              <ul class="social-list d-flex">
+                <li>
+                  <a href="#" class="social-btn">
+                    <img src="./icons/twitter-brands-solid-full.png" alt="twitter" />
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-btn">
+                    <img src="./icons/linkedin-brands-solid-full.png" alt="linkedin" />
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-btn">
+                    <img src="./icons/instagram-brands-solid-full.png" alt="instagram" />
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="item w-100 w-md-50 w-lg-33">
+            <div class="inner author-card bg-rose text-center">
+              <span class="author-badge tag-violet">Creative</span>
+              <div class="author-img">
+                <img
+                  src="./images/avatar-3.jpg"
+                  alt="Jordan Miles"
+                  class="w-100 d-block"
+                />
+              </div>
+              <h3>Jordan Miles</h3>
+              <p class="author-role">Front-End Culture Writer</p>
+              <p class="author-bio">
+                Covers the shift away from generic web templates toward playful,
+                accessible interfaces built with strong fundamentals.
+              </p>
+              <ul class="social-list d-flex">
+                <li>
+                  <a href="#" class="social-btn">
+                    <img src="./icons/twitter-brands-solid-full.png" alt="twitter" />
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-btn">
+                    <img src="./icons/linkedin-brands-solid-full.png" alt="linkedin" />
+                  </a>
+                </li>
+                <li>
+                  <a href="#" class="social-btn">
+                    <img src="./icons/instagram-brands-solid-full.png" alt="instagram" />
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- authors end -->
+
+    <!-- community start -->
+    <div class="community" id="community">
+      <div class="container">
+        <div class="section-center text-center">
+          <h2>Join The Rebellion</h2>
+          <p>Where designers and developers share real feedback every week</p>
+          <div class="title-line"></div>
+        </div>
+
+        <div class="community-row d-flex">
+          <div class="item w-100 w-lg-50">
+            <div class="community-info">
+              <h3>Become Part of Something Bigger</h3>
+              <div class="community-box">
+                <p>
+                  Skip the vague comments and polite praise. Connect with over
+                  12,000 builders trading sharp reviews, fresh layouts, and
+                  practical CSS tips.
+                </p>
+              </div>
+
+              <ul class="perks-list">
+                <li class="d-flex">
+                  <span class="perk-icon bg-coral">
+                    <img src="./icons/check-solid-full.png" alt="check" />
+                  </span>
+                  <span>Weekly raw UX breakdown emails</span>
+                </li>
+                <li class="d-flex">
+                  <span class="perk-icon bg-blue">
+                    <img src="./icons/check-solid-full.png" alt="check" />
+                  </span>
+                  <span>Live portfolio reviews on Discord</span>
+                </li>
+                <li class="d-flex">
+                  <span class="perk-icon bg-violet">
+                    <img src="./icons/check-solid-full.png" alt="check" />
+                  </span>
+                  <span>Early access to layout challenges</span>
+                </li>
+                <li class="d-flex">
+                  <span class="perk-icon bg-teal">
+                    <img src="./icons/check-solid-full.png" alt="check" />
+                  </span>
+                  <span>Zero fluff, zero spam, real talk</span>
+                </li>
+              </ul>
+
+              <a href="#newsletter" class="main-btn btn-dark community-btn d-flex">
+                <img src="./icons/discord-brands-solid-full.png" alt="discord" />
+                <span>Join Now - It's Free</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="item w-100 w-lg-50">
+            <div class="testimonials-box">
+              <h3>What Rebels Say</h3>
+
+              <div class="quote-card bg-rose">
+                <p>
+                  "The typography notes alone fixed three client projects I was
+                  stuck on. Best design community I joined this year."
+                </p>
+                <div class="quote-user d-flex">
+                  <div class="quote-avatar">
+                    <img src="./images/avatar-4.avif" alt="Samira Adel" />
+                  </div>
+                  <div>
+                    <h4>Samira Adel</h4>
+                    <span>Product Designer</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="quote-card bg-sky">
+                <p>
+                  "Finally a blog that skips hype and explains why bold borders
+                  and hard shadows actually improve clarity."
+                </p>
+                <div class="quote-user d-flex">
+                  <div class="quote-avatar">
+                    <img src="./images/avatar-5.jpg" alt="Omar Khaled" />
+                  </div>
+                  <div>
+                    <h4>Omar Khaled</h4>
+                    <span>Front-End Developer</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="quote-card bg-mint">
+                <p>
+                  "Every Friday teardown feels like sitting next to a senior
+                  designer who tells you the truth kindly and clearly."
+                </p>
+                <div class="quote-user d-flex">
+                  <div class="quote-avatar">
+                    <img src="./images/avatar-6.avif" alt="Lina Hassan" />
+                  </div>
+                  <div>
+                    <h4>Lina Hassan</h4>
+                    <span>UI Engineer</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer -->
+    <div class="footer" id="newsletter">
+      <div class="container">
+        <div class="footer-row d-flex">
+          <div class="item w-100 w-lg-40">
+            <div class="footer-brand d-flex">
+              <span class="footer-icon">
+                <img src="./icons/pen-nib-solid-full.png" alt="pen nib" />
+              </span>
+              <h3>The UX Review</h3>
+            </div>
+            <p class="footer-desc">
+              Honest essays, UI breakdowns, and practical front-end notes built
+              for designers and developers who care about craft.
+            </p>
+            <ul class="social-list footer-social d-flex">
+              <li>
+                <a href="#" class="social-btn">
+                  <img src="./icons/twitter-brands-solid-full.png" alt="twitter" />
+                </a>
+              </li>
+              <li>
+                <a href="#" class="social-btn">
+                  <img src="./icons/linkedin-brands-solid-full.png" alt="linkedin" />
+                </a>
+              </li>
+              <li>
+                <a href="#" class="social-btn">
+                  <img src="./icons/instagram-brands-solid-full.png" alt="instagram" />
+                </a>
+              </li>
+              <li>
+                <a href="#" class="social-btn">
+                  <img src="./icons/discord-brands-solid-full.png" alt="discord" />
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="item w-100 w-sm-50 w-lg-20">
+            <h4>Categories</h4>
+            <ul class="footer-links">
+              <li><a href="#articles">Tech</a></li>
+              <li><a href="#articles">Design</a></li>
+              <li><a href="#articles">Culture</a></li>
+              <li><a href="#articles">Opinion</a></li>
+              <li><a href="#articles">Tutorials</a></li>
+            </ul>
+          </div>
+
+          <div class="item w-100 w-sm-50 w-lg-40">
+            <h4>Newsletter</h4>
+            <p class="footer-desc">
+              Get fresh breakdowns sent straight to your inbox every week. No
+              spam, unsubscribe anytime.
+            </p>
+            <form action="" class="news-form">
+              <label for="user_email">Email Address</label>
+              <input
+                type="email"
+                name="user_email"
+                id="user_email"
+                placeholder="your@email.com"
+                required
+              />
+              <button type="submit" class="main-btn news-btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom d-flex">
+          <p> 2026 The UX Review. All rights reserved.</p>
+          <ul class="bottom-links d-flex">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
